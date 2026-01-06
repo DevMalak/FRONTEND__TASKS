@@ -1,0 +1,96 @@
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    padding:;
+}
+
+.container {
+    width: 800px;             
+    margin: 100px auto 0 auto; 
+}
+
+.left {
+    float: left;                  /* LEFT COLUMN: INFORMATION */
+    width: 420px;               
+}
+
+.left h1 {                          
+    color: #1877f2;             
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.left p {
+    font-size: 26px;
+    line-height: 30px;
+    color: #1c1e21;
+}
+
+.right {                                             /* RIGHT COLUMN: LOGIN FORM */
+    float: left;                
+    width: 360px;
+}
+
+.right form {                                         /* Styling the login form inside the right column */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.right input[type="text"],                                       /* Text input and password input fields */
+.right input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    margin-bottom: 12px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+}
+
+.right input[type="submit"] {                            /* Submit button */
+    width: 100%;
+    padding: 14px;
+    font-size: 20px;
+    background-color: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.right input[type="button"] {                              /* Button for creating a new account */
+    width: 100%;
+    padding: 12px;
+    font-size: 17px;
+    background-color: #42b72a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.right a {                              /* Links inside the login column */
+    display: block;
+    margin: 15px 0;
+    font-size: 14px;
+    color: #1877f2;
+    
+}
+
+.right hr {                                 /* Horizontal line inside the login form */
+    border: none;
+    height: 1px;
+    background-color: #dadde1;
+    margin: 20px 0;
+}
+
+.right p {                                   /* login paraghraph*/
+    text-align: center;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+
+
